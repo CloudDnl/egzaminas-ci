@@ -1,0 +1,5 @@
+Sunkiausia buvo teorija, reikia daugiau pasikartoti ja. 
+neblogai pavyko yml failas, testai, klaidu radimas. 
+Dar nevisai suprantu kaip veikia PR, reikia pasikartoti. 
+
+:)
